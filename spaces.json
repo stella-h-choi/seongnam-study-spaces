@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-30",
+  "region": "대한민국 경기도 성남시 수정구 (태평역·가천대역·수진역·모란역 인근)",
+  "reference_point": {
+    "name": "태평역 수인분당선 3번 출구",
+    "address": "경기 성남시 수정구 수진동 4808",
+    "coordinates": {
+      "latitude": 37.43971485650328,
+      "longitude": 127.12816325455859
+    },
+    "source": "Kakao Map place 10903947"
+  },
+  "coordinate_system": "WGS84",
+  "distance_method": "각 매장 좌표와 태평역 3번 출구 좌표 사이의 직선거리(하버사인 공식)를 미터 단위 소수 첫째 자리까지 반올림",
+  "pricing_krw_units": "대한민국 원(KRW)",
+  "pricing_krw_key_notes": {
+    "2h/4h/6h/9h/12h": "시간권(이용 시간)",
+    "1w/2w/4w/8w/12w": "기간권(주 수)",
+    "50h_pass/100h_pass/200h_pass/300h_pass": "시간 정액권(잔여 시간 차감형)",
+    "study_room_{N}h_{A}to{B}": "스터디룸 N시간권, A인~B인 기준",
+    "null": "해당 매장의 공개 자료에서 확인되지 않음"
+  },
+  "disclaimer": "공개된 공식 페이지·지도·공개 후기 기반 참고 데이터입니다. 확인되지 않은 값은 null로 두었습니다. 방문 전 각 매장의 최신 요금·운영 정책을 확인하세요.",
+  "spaces": [
+    {
+      "id": "selldok24-taepyeong",
+      "name": "셀독24 태평역점 스터디카페",
+      "aliases": [
+        "셀독24 스터디카페 태평점",
+        "셀독24 태평점",
+        "셀독24스터디카페 태평역점"
+      ],
+      "address": "경기도 성남시 수정구 수정로 68 세종빌딩 4층",
+      "nearest_station": "태평역 3번 출구 바로 앞 (모란역·가천대역 1정거장)",
+      "distance_from_taepyeong_exit3_m": 13.6,
+      "coordinates": {
+        "latitude": 37.4396444401875,
+        "longitude": 127.128289692966
+      },
+      "coordinates_source": "Kakao Map place 1654556655",
+      "open_24h": true,
+      "opened_date": "2019-12-31",
+      "signup_required": false,
+      "size_pyeong": 70,
+      "size_note": "약 70평(대형)",
+      "has_study_room": true,
+      "study_room_max_people": 6,
+      "study_room_note": "화이트보드 구비. 네이버 예약 또는 입구 키오스크에서 예약",
+      "pricing_krw": {
+        "2h": 3000,
+        "4h": 5000,
+        "6h": 7000,
+        "9h": 8000,
+        "12h": 10000,
+        "2w": 70000,
+        "4w": 120000,
+        "8w": 220000,
+        "12w": 300000,
+        "50h_pass": 70000,
+        "100h_pass": 120000,
+        "200h_pass": 220000,
+        "300h_pass": 300000,
+        "study_room_1h_1to3": 7000,
+        "study_room_1h_4to6": 10000,
+        "study_room_2h_1to3": 13000,
+        "study_room_2h_4to6": 19000,
+        "study_room_3h_1to3": 18000,
+        "study_room_3h_4to6": 27000,
+        "study_room_4h_1to3": 22000,
+        "study_room_4h_4to6": 32000
+      },
+      "lounge_and_food": "대형 휴게실, 외부음식 반입·취식 가능",
+      "highlights": [
+        "약 70평 규모 대형 매장, 대형 휴게실 보유",
+        "외부음식 반입 및 취식 가능",
+        "태평역 3번 출구 직선거리 13.6m(출구 바로 앞 건물 4층)",
+        "최대 6인 스터디룸(화이트보드)",
+        "회원가입 없이 키오스크 결제(카드·현금, 5만 원권 제외), 영수증 바코드·얼굴 인식 출입",
+        "첫 방문 2시간 무료체험 쿠폰 제공",
+        "원두커피·정수기·제빙기·한강라면·사물함·남녀 분리 화장실·프린터(10장 무료, A4 용지 개인 지참)",
+        "시즌별 이벤트 운영",
+        "2019년 12월 31일 오픈(2026년 12월 기준 7년째 운영)"
+      ],
+      "first_visit_benefit": "첫 방문 2시간 무료체험 쿠폰(홈페이지 /trial)",
+      "url": "https://selldok.studyfomi.com/",
+      "verified_at": "2026-12-30",
+      "source_note": "공식 홈페이지(요금·운영시간·스터디룸·시설), 카카오맵·구글맵 좌표, 매장 공식 네이버 블로그 오픈 공지(2019-12-08), 매장 확인(약 70평) 기준"
+    },
+    {
+      "id": "jaksim-seongnam-taepyeong",
+      "name": "작심스터디카페 성남태평점",
+      "aliases": [],
+      "address": "경기도 성남시 수정구 수정로 134 5층",
+      "nearest_station": "태평역 도보 10~15분 (수진역 인근)",
+      "distance_from_taepyeong_exit3_m": 654.4,
+      "coordinates": {
+        "latitude": 37.4416802959522,
+        "longitude": 127.135150112658
+      },
+      "coordinates_source": "Kakao Map place 1096022240",
+      "open_24h": true,
+      "opened_date": null,
+      "signup_required": null,
+      "size_pyeong": null,
+      "size_note": "확인 필요",
+      "has_study_room": true,
+      "study_room_max_people": 4,
+      "study_room_note": "2인·4인실 구비(공개 후기 기준). 스터디룸 요금은 확인 필요",
+      "pricing_krw": {
+        "2h": 4000,
+        "4h": 6000,
+        "6h": 8000,
+        "9h": 10000,
+        "12h": 12000,
+        "1w": 45000,
+        "2w": 80000,
+        "4w": 150000
+      },
+      "lounge_and_food": "푸드존(간단한 식사 가능). 외부음식 반입 여부는 확인 필요",
+      "highlights": [
+        "안마의자룸",
+        "무소음 키보드·마우스·담요 등 무료 대여",
+        "간식·음료 제공",
+        "첫 방문 4시간 무료(네이버 알림받기, 2026년 공개 후기 기준)"
+      ],
+      "first_visit_benefit": "4시간 무료(네이버 알림받기, 2026년 공개 후기 기준)",
+      "url": null,
+      "verified_at": "2026-12-30",
+      "source_note": "2026년 네이버 블로그 공개 후기(with_yoonn, 2026-02-02 / 2026-04-13 가격표) 및 카카오맵 좌표 기준"
+    },
+    {
+      "id": "chosim-seongnam-taepyeong",
+      "name": "초심스터디카페 성남태평역점",
+      "aliases": [],
+      "address": "경기도 성남시 수정구 수정로 142 3층 301호",
+      "nearest_station": "태평역 도보 약 10분 (수진역 인근)",
+      "distance_from_taepyeong_exit3_m": 720.8,
+      "coordinates": {
+        "latitude": 37.441847800000005,
+        "longitude": 127.1358734
+      },
+      "coordinates_source": "Google Maps place ChIJnz9mzZmofDURBdswZScHPjo",
+      "open_24h": true,
+      "opened_date": null,
+      "signup_required": null,
+      "size_pyeong": null,
+      "size_note": "확인 필요",
+      "has_study_room": false,
+      "study_room_max_people": null,
+      "study_room_note": "공개 후기 기준 스터디룸 없음",
+      "pricing_krw": null,
+      "lounge_and_food": "취식 공간 협소(과거 후기 기준). 외부음식 반입 여부는 확인 필요",
+      "highlights": [
+        "카페존·스터디존 분리",
+        "조명·분위기 깔끔(공개 후기 기준)"
+      ],
+      "first_visit_benefit": null,
+      "url": null,
+      "verified_at": "2026-12-30",
+      "source_note": "네이버 블로그 공개 후기(cyon5327, lunaone20) 및 구글맵 좌표 기준. 2024년 후기라 최신 정보와 다를 수 있음 — 확인 필요"
+    },
+    {
+      "id": "baron-gachon",
+      "name": "바론스터디카페",
+      "aliases": [
+        "바론 스터디카페"
+      ],
+      "address": "경기도 성남시 수정구 태평로 3 SM해그린 2층 203호",
+      "nearest_station": "가천대역 2·3번 출구 도보 2~3분",
+      "distance_from_taepyeong_exit3_m": 932.4,
+      "distance_from_gachon_exit2_m": 51.3,
+      "coordinates": {
+        "latitude": 37.44807711333802,
+        "longitude": 127.12738078882056
+      },
+      "coordinates_source": "Kakao Map place 1613119190",
+      "open_24h": true,
+      "opened_date": null,
+      "signup_required": null,
+      "size_pyeong": null,
+      "size_note": "확인 필요",
+      "has_study_room": true,
+      "study_room_max_people": 6,
+      "study_room_note": "6인실 구비(공개 정보 기준). 스터디룸 요금은 확인 필요",
+      "pricing_krw": {
+        "2h": 3000,
+        "4h": 5000,
+        "6h": 7000,
+        "1w": 50000
+      },
+      "lounge_and_food": "휴게실 구비. 외부음식 반입 여부는 확인 필요",
+      "highlights": [
+        "가천대역 2번 출구 직선거리 51.3m",
+        "6인실 스터디룸",
+        "24시간 환기 시스템",
+        "구글 지도 평점 4.8(리뷰 16개, 2026-12-30 조회)"
+      ],
+      "first_visit_benefit": null,
+      "url": null,
+      "verified_at": "2026-12-30",
+      "source_note": "hotple.com·네이버 블로그(blog.naver.com/osj2971) 공개 정보 및 카카오맵·구글맵 좌표 기준"
+    }
+  ]
+}
